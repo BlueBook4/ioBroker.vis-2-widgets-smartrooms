@@ -2,7 +2,7 @@
   {
     "tpl": "tplImage",
     "data": {
-      "src": "widgets/vis-2-widgets-smartrooms/grundstueck.svg",
+      "src": "widgets/vis-2-widgets-smartrooms/grundlage.svg",
       "stretch": true,
       "allowUserInteractions": false
     },
@@ -351,13 +351,759 @@
     "widgetSet": "vis-2-widgets-smartrooms"
   },
   {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "stone",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 467,
+      "top": 56,
+      "width": 406,
+      "height": 17
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "wall",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 877,
+      "top": 56,
+      "width": 393,
+      "height": 17
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "gabion",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1258,
+      "top": 71,
+      "width": 20,
+      "height": 310
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "screen",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1258,
+      "top": 382,
+      "width": 20,
+      "height": 394
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "brick",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 470,
+      "top": 778,
+      "width": 791,
+      "height": 20
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "hedge",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 484,
+      "top": 751,
+      "width": 303,
+      "height": 34
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "hedge",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 786,
+      "top": 753,
+      "width": 281,
+      "height": 34
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "hedge",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 911,
+      "top": 64,
+      "width": 266,
+      "height": 25
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "screen",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1,
+      "top": 195,
+      "width": 14,
+      "height": 180
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "fence",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 3,
+      "top": 480,
+      "width": 12,
+      "height": 205
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "gate",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 6,
+      "top": 388,
+      "width": 19,
+      "height": 80
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "glass",
+      "rotation": -90,
+      "stretch": true,
+      "coverOpacity": 83,
+      "objectName": "Terrassendach"
+    },
+    "style": {
+      "left": 627,
+      "top": 252,
+      "width": 239,
+      "height": 155
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "sage",
+      "rotation": -90,
+      "stretch": true,
+      "coverOpacity": 92,
+      "extension": 57,
+      "objectName": "Markise am Essplatz"
+    },
+    "style": {
+      "left": 625,
+      "top": 469,
+      "width": 202,
+      "height": 166
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "planter",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 919,
+      "top": 95,
+      "width": 67,
+      "height": 113
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "planter",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 997,
+      "top": 95,
+      "width": 67,
+      "height": 113
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "planter",
+      "rotation": 90,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1075,
+      "top": 95,
+      "width": 67,
+      "height": 113
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lounger",
+      "rotation": -14,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1035,
+      "top": 537,
+      "width": 82,
+      "height": 125
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lounger",
+      "rotation": 14,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1137,
+      "top": 521,
+      "width": 80,
+      "height": 126
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "parasol",
+      "rotation": 10,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1092,
+      "top": 607,
+      "width": 103,
+      "height": 103
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "bench",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 665,
+      "top": 690,
+      "width": 112,
+      "height": 46
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lavender",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 700,
+      "top": 737,
+      "width": 98,
+      "height": 45
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lime",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 15,
+      "top": 212,
+      "width": 134,
+      "height": 134
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "maple",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 110,
+      "top": 268,
+      "width": 88,
+      "height": 88
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lavender",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 23,
+      "top": 336,
+      "width": 88,
+      "height": 42
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "cherry",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 5,
+      "top": 512,
+      "width": 155,
+      "height": 155
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "boxwood",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 131,
+      "top": 641,
+      "width": 41,
+      "height": 41
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "pot",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 162,
+      "top": 331,
+      "width": 37,
+      "height": 37
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "pot",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 161,
+      "top": 474,
+      "width": 37,
+      "height": 37
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "birch",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 511,
+      "top": 61,
+      "width": 83,
+      "height": 83
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "pine",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 746,
+      "top": 53,
+      "width": 128,
+      "height": 128
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "apple",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1145,
+      "top": 86,
+      "width": 123,
+      "height": 123
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "fir",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1177,
+      "top": 183,
+      "width": 91,
+      "height": 91
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "pine",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 1166,
+      "top": 662,
+      "width": 114,
+      "height": 114
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "lime",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 824,
+      "top": 667,
+      "width": 131,
+      "height": 131
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "cherry",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 506,
+      "top": 679,
+      "width": 116,
+      "height": 116
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "grass",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 902,
+      "top": 478,
+      "width": 54,
+      "height": 54
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "boxwood",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 842,
+      "top": 620,
+      "width": 53,
+      "height": 53
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "pot",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 830,
+      "top": 425,
+      "width": 42,
+      "height": 42
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "grass",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100
+    },
+    "style": {
+      "left": 641,
+      "top": 408,
+      "width": 44,
+      "height": 44
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "string",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Terrasse · Lichterkette"
+    },
+    "style": {
+      "left": 645,
+      "top": 393,
+      "width": 208,
+      "height": 46
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "walllight",
+      "rotation": -90,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Hauswand"
+    },
+    "style": {
+      "left": 624,
+      "top": 419,
+      "width": 59,
+      "height": 57
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "bollard",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Weg links"
+    },
+    "style": {
+      "left": 42,
+      "top": 354,
+      "width": 56,
+      "height": 56
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "bollard",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Weg rechts"
+    },
+    "style": {
+      "left": 42,
+      "top": 446,
+      "width": 56,
+      "height": 56
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "spot",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Beet"
+    },
+    "style": {
+      "left": 911,
+      "top": 507,
+      "width": 57,
+      "height": 57
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "orb",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Lounge"
+    },
+    "style": {
+      "left": 969,
+      "top": 579,
+      "width": 68,
+      "height": 68
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsOutdoor",
+    "data": {
+      "motif": "double",
+      "rotation": 0,
+      "stretch": true,
+      "coverOpacity": 100,
+      "objectName": "Garage"
+    },
+    "style": {
+      "left": 464,
+      "top": 140,
+      "width": 83,
+      "height": 63
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
     "tpl": "tplSmartRoomsWind",
     "data": {},
     "style": {
-      "left": 884,
+      "left": 879,
       "top": 282,
-      "width": 172,
-      "height": 174
+      "width": 163,
+      "height": 167
     },
     "widgetSet": "vis-2-widgets-smartrooms"
   },

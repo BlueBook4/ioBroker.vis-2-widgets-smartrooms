@@ -2,10 +2,11 @@
 // No second React copy or auxiliary server is needed.
 import {connect, h, editing} from './shared.js';
 import {metadata, translations} from './attributes.js';
+import {SmartOutdoor} from './outdoor.js';
 import {SmartRoom} from './room.js';
 import {SmartHeader, SmartWind, SmartCamera} from './extras.js';
 
-const components = {SmartRoom, SmartHeader, SmartWind, SmartCamera};
+const components = {SmartRoom, SmartHeader, SmartWind, SmartCamera, SmartOutdoor};
 const registry = new Map();
 
 export async function init(shareScope) {
@@ -31,7 +32,7 @@ export async function get(request) {
             renderWidgetBody(props) {
                 super.renderWidgetBody(props);
                 // Only the polygon itself should catch touches in an L-shaped room.
-                if (name === 'SmartRoom' && !editing(this)) props.style.pointerEvents = 'none';
+                if ((name === 'SmartRoom' || name === 'SmartOutdoor') && !editing(this)) props.style.pointerEvents = 'none';
                 return h(Body, {widget:this});
             }
         };

@@ -30,10 +30,11 @@ globalThis.window = {visRxWidget:class {
     renderWidgetBody(props) {props.className='vis-widget';}
 }};
 
-test('module federation resolves the four VIS classes with translated fields',async()=>{
+test('module federation resolves the five VIS classes with translated fields',async()=>{
     await init({react:{'18':{get:async()=>()=>({default:React})}}});
     const {default:lang} = (await get('./translations'))();
     const ids = new Set();
+    const groupLabels = new Set();
     for(const name of set.components) {
         const {default:Widget}=(await get('./'+name))();
         const widget=new Widget();
@@ -46,6 +47,9 @@ test('module federation resolves the four VIS classes with translated fields',as
         assert.ok(lang.de[info.visWidgetLabel]);
         assert.match(info.id,/^tplSmartRooms/);
         ids.add(info.id);
+        const title=lang.de[info.visAttrs[0].label];
+        assert.ok(title);
+        groupLabels.add(title);
         const props={style:{}};
         assert.equal(widget.renderWidgetBody(props).props.widget,widget);
         assert.equal(props.className,'vis-widget');
@@ -57,7 +61,8 @@ test('module federation resolves the four VIS classes with translated fields',as
             if (field.type==='custom') assert.equal(typeof field.component,'function');
         }
     }
-    assert.equal(ids.size,4);
+    assert.equal(ids.size,5);
+    assert.equal(groupLabels.size,5);
     await assert.rejects(get('./missing'));
 });
 test('loaded React share takes precedence and init also supports a synchronous host',async()=>{
