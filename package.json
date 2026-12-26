@@ -1,0 +1,22 @@
+{
+  "name": "iobroker.vis-2-widgets-smartrooms",
+  "version": "0.1.0",
+  "description": "SmartRooms – SVG rooms, floor controls, camera and wind rose for ioBroker vis-2",
+  "author": "BlueBook4",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["ioBroker", "vis-2", "floorplan", "widgets"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BlueBook4/ioBroker.vis-2-widgets-smartrooms.git"
+  },
+  "bugs": {"url": "https://github.com/BlueBook4/ioBroker.vis-2-widgets-smartrooms/issues"},
+  "homepage": "https://github.com/BlueBook4/ioBroker.vis-2-widgets-smartrooms",
+  "main": "widgets/vis-2-widgets-smartrooms/customWidgets.js",
+  "files": ["admin", "io-package.json", "widgets", "examples", "LICENSE", "README.md"],
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepack": "npm test"
+  }
+}

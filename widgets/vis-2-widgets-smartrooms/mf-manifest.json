@@ -1,0 +1,65 @@
+{
+  "name": "vis2SmartRooms",
+  "exposes": [
+    {
+      "name": "SmartRoom",
+      "path": "./SmartRoom",
+      "assets": {
+        "js": {
+          "sync": [
+            "room.js",
+            "floor.js",
+            "model.js"
+          ]
+        }
+      }
+    },
+    {
+      "name": "SmartHeader",
+      "path": "./SmartHeader",
+      "assets": {
+        "js": {
+          "sync": [
+            "extras.js"
+          ]
+        }
+      }
+    },
+    {
+      "name": "SmartWind",
+      "path": "./SmartWind",
+      "assets": {
+        "js": {
+          "sync": [
+            "extras.js"
+          ]
+        }
+      }
+    },
+    {
+      "name": "SmartCamera",
+      "path": "./SmartCamera",
+      "assets": {
+        "js": {
+          "sync": [
+            "extras.js"
+          ]
+        }
+      }
+    },
+    {
+      "name": "translations",
+      "path": "./translations",
+      "assets": {
+        "js": {
+          "sync": [
+            "attributes.js",
+            "editor.js",
+            "geometry.js",
+            "shared.js"
+          ]
+        }
+      }
+    }
+  ]
+}
