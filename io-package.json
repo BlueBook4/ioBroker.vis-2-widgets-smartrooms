@@ -1,0 +1,48 @@
+{
+  "common": {
+    "name": "vis-2-widgets-smartrooms",
+    "version": "0.1.0",
+    "news": {
+      "0.1.0": {
+        "en": "First preview with SVG rooms, polygon editor, header, wind rose and camera.",
+        "de": "Erste Testversion mit SVG-Räumen, Formeditor, Kopfzeile, Windrose und Kamera."
+      }
+    },
+    "title": "SmartRooms for vis-2",
+    "titleLang": {"en": "SmartRooms for vis-2", "de": "SmartRooms für vis-2"},
+    "desc": {
+      "en": "Draw rooms and control lighting, climate and cleaning on a floor plan.",
+      "de": "Räume im Grundriss zeichnen und Licht, Klima und Reinigung steuern."
+    },
+    "authors": ["BlueBook4"],
+    "keywords": ["vis-2", "SVG", "floorplan", "SmartRooms"],
+    "platform": "Javascript/Node.js",
+    "type": "visualization-widgets",
+    "onlyWWW": true,
+    "mode": "once",
+    "tier": 3,
+    "enabled": true,
+    "loglevel": "info",
+    "icon": "vis-2-widgets-smartrooms.svg",
+    "extIcon": "https://raw.githubusercontent.com/BlueBook4/ioBroker.vis-2-widgets-smartrooms/main/admin/vis-2-widgets-smartrooms.svg",
+    "readme": "https://github.com/BlueBook4/ioBroker.vis-2-widgets-smartrooms/blob/main/README.md",
+    "license": "MIT",
+    "licenseInformation": {"type": "free", "license": "MIT"},
+    "adminUI": {"config": "none"},
+    "restartAdapters": ["vis-2"],
+    "connectionType": "local",
+    "dataSource": "push",
+    "visWidgets": {
+      "vis2SmartRooms": {
+        "name": "vis2SmartRooms",
+        "url": "vis-2-widgets-smartrooms/customWidgets.js",
+        "bundlerType": "module",
+        "i18n": "component",
+        "components": ["SmartRoom", "SmartHeader", "SmartWind", "SmartCamera"]
+      }
+    }
+  },
+  "native": {},
+  "objects": [],
+  "instanceObjects": []
+}

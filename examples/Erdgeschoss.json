@@ -1,0 +1,438 @@
+[
+  {
+    "tpl": "tplImage",
+    "data": {
+      "src": "widgets/vis-2-widgets-smartrooms/grundstueck.svg",
+      "stretch": true,
+      "allowUserInteractions": false
+    },
+    "style": {
+      "left": 0,
+      "top": 54,
+      "width": 1280,
+      "height": 746
+    },
+    "widgetSet": "basic"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Büro",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 1,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 3,
+      "doorPos": 75
+    },
+    "style": {
+      "left": 204,
+      "top": 166,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Bad",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 1,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 3,
+      "doorPos": 56
+    },
+    "style": {
+      "left": 344,
+      "top": 166,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Wohnen",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 1,
+      "windowPos": 50,
+      "window2Edge": 2,
+      "window2Pos": 64,
+      "doorEdge": 3,
+      "doorPos": 63
+    },
+    "style": {
+      "left": 484,
+      "top": 166,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Diele",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 0,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 4,
+      "doorPos": 50
+    },
+    "style": {
+      "left": 204,
+      "top": 340,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Flur",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 0,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 0,
+      "doorPos": 45
+    },
+    "style": {
+      "left": 344,
+      "top": 340,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Essen",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 0,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 2,
+      "doorPos": 64
+    },
+    "style": {
+      "left": 484,
+      "top": 340,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Gast",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 3,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 1,
+      "doorPos": 78
+    },
+    "style": {
+      "left": 204,
+      "top": 514,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "WC",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 3,
+      "windowPos": 50,
+      "window2Edge": 0,
+      "window2Pos": 64,
+      "doorEdge": 1,
+      "doorPos": 46
+    },
+    "style": {
+      "left": 344,
+      "top": 514,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Küche",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "wallColor": "#505b55",
+      "windowEdge": 3,
+      "windowPos": 50,
+      "window2Edge": 2,
+      "window2Pos": 64,
+      "doorEdge": 1,
+      "doorPos": 75
+    },
+    "style": {
+      "left": 484,
+      "top": 514,
+      "width": 140,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Einfahrt L",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 0,
+      "top": 54,
+      "width": 204,
+      "height": 112
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Garage",
+      "allowControl": false,
+      "walls": true,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)",
+      "doorEdge": 4
+    },
+    "style": {
+      "left": 204,
+      "top": 54,
+      "width": 262,
+      "height": 112
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Einfahrt R",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 0,
+      "top": 688,
+      "width": 204,
+      "height": 112
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Carport",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 204,
+      "top": 688,
+      "width": 262,
+      "height": 112
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Vorgarten",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 0,
+      "top": 166,
+      "width": 204,
+      "height": 522
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Terrasse",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 624,
+      "top": 201,
+      "width": 252,
+      "height": 460
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsRoom",
+    "data": {
+      "roomName": "Garten",
+      "allowControl": false,
+      "walls": false,
+      "group": "Haus",
+      "floorColor": "rgba(255,255,255,0)"
+    },
+    "style": {
+      "left": 876,
+      "top": 218,
+      "width": 404,
+      "height": 445
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsWind",
+    "data": {},
+    "style": {
+      "left": 884,
+      "top": 282,
+      "width": 172,
+      "height": 174
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsCamera",
+    "data": {
+      "cameraName": "Einfahrt links",
+      "interval": 0,
+      "opacity": 58
+    },
+    "style": {
+      "left": 20,
+      "top": 101,
+      "width": 144,
+      "height": 64
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsCamera",
+    "data": {
+      "cameraName": "Haustür",
+      "interval": 0,
+      "opacity": 58
+    },
+    "style": {
+      "left": 32,
+      "top": 407,
+      "width": 144,
+      "height": 64
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsCamera",
+    "data": {
+      "cameraName": "Einfahrt rechts",
+      "interval": 0,
+      "opacity": 58
+    },
+    "style": {
+      "left": 18,
+      "top": 728,
+      "width": 144,
+      "height": 64
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsCamera",
+    "data": {
+      "cameraName": "Terrasse",
+      "interval": 0,
+      "opacity": 58
+    },
+    "style": {
+      "left": 695,
+      "top": 553,
+      "width": 144,
+      "height": 64
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  },
+  {
+    "tpl": "tplSmartRoomsHeader",
+    "data": {
+      "group": "Haus",
+      "clock": true
+    },
+    "style": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 54
+    },
+    "widgetSet": "vis-2-widgets-smartrooms"
+  }
+]
