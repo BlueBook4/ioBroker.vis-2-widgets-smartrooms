@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="746" viewBox="0 0 1280 746">
+<title>SmartRooms · Grundlage für das Beispiel im Querformat</title>
+<defs>
+ <linearGradient id="lawn" x2=".95" y2="1"><stop stop-color="#d8e3c4"/><stop offset="1" stop-color="#a2c39c"/></linearGradient>
+ <linearGradient id="shade" x2=".2" y2="1"><stop stop-color="#344334" stop-opacity=".22"/><stop offset="1" stop-color="#264626" stop-opacity=".02"/></linearGradient>
+ <radialGradient id="leaf" cx=".28" cy=".2" r=".82"><stop stop-color="#d3e2ac"/><stop offset=".54" stop-color="#91b280"/><stop offset="1" stop-color="#548068"/></radialGradient>
+ <linearGradient id="linen" x2=".4" y2="1"><stop stop-color="#faf6ee"/><stop offset="1" stop-color="#d8ccbb"/></linearGradient>
+ <linearGradient id="roof" x2=".1" y2="1"><stop stop-color="#95a9aa"/><stop offset=".44" stop-color="#c5d0ca"/><stop offset="1" stop-color="#768e92"/></linearGradient>
+ <linearGradient id="oak" x2="0" y2="1"><stop stop-color="#e9d8bd"/><stop offset="1" stop-color="#b99f7b"/></linearGradient>
+ <pattern id="grass" width="100" height="100" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".06" d="M0 0h50v100H0z"/></pattern>
+ <pattern id="wood" width="120" height="44" patternUnits="userSpaceOnUse">
+  <path fill="#ece1ce" d="M0 0h120v44H0z"/><path fill="#f3e8d5" d="M0 0h120v11H0zM40 11h65v11H40zM0 33h78v11H0z"/>
+  <path stroke="#bca987" stroke-opacity=".42" fill="none" stroke-width=".8" d="M0 .5h120M0 11h120M0 22h120M0 33h120M18 0v11M40 11v11M105 11v11M67 22v11M78 33v11"/>
+ </pattern>
+ <pattern id="tile" width="28" height="28" patternUnits="userSpaceOnUse"><rect width="28" height="28" fill="#eceee8"/><path d="M0 1h28M1 0v28" stroke="#cacfc9"/></pattern>
+ <pattern id="pave" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#d2d3c8"/><path d="M0 1h32M1 0v32" stroke="#afb8ad" stroke-opacity=".7"/></pattern>
+ <pattern id="deck" width="22" height="81" patternUnits="userSpaceOnUse"><rect width="22" height="81" fill="#d8bc97"/><rect width="11" height="81" fill="#e1c49f"/><path d="M0 0v81M11 0v81M0 3h11M11 41h11" stroke="#b49e80" opacity=".6"/></pattern>
+ <g id="tree"><ellipse rx="39" ry="37" cx="4" cy="8" fill="#2c513d" opacity=".21"/>
+  <g fill="url(#leaf)"><circle r="35"/><circle cx="-24" cy="-4" r="17"/><circle cx="7" cy="18" r="22"/><circle cx="23" cy="-8" r="18"/><circle cx="-10" cy="-21" r="17"/><circle cx="10" cy="-15" r="19"/><circle cx="-17" cy="14" r="17"/><circle cx="0" cy="-3" r="22"/></g>
+ </g>
+ <g id="chair"><rect x="-12" y="-10" width="26" height="25" rx="8" fill="#664c33" opacity=".2"/><rect x="-13" y="-13" width="26" height="25" rx="8" fill="url(#linen)" stroke="#b6ae9c"/><path d="M-9-6Q-10-10 0-10T9-6" fill="none" stroke="#b29875" stroke-width="4"/></g>
+ <g id="bed"><rect width="107" height="59" rx="5" x="-2" y="1" fill="#675444" opacity=".23"/><rect width="103" height="54" rx="6" fill="#fffaf2"/><rect x="4" y="4" width="20" height="21" rx="5" fill="#e7dfd2"/><rect x="4" y="29" width="20" height="21" rx="5" fill="#e7dfd2"/><rect x="26" width="77" height="54" rx="6" fill="url(#roof)"/><path d="M41 0v54" stroke="#eff6f0" stroke-width="3"/></g>
+ <g id="sofa"><rect x="1" y="5" width="103" height="38" rx="8" fill="#5f503f" opacity=".18"/><rect width="104" height="38" rx="8" fill="#a5a799"/><rect x="6" y="9" width="45" height="28" rx="6" fill="url(#linen)"/><rect x="53" y="9" width="45" height="28" rx="6" fill="url(#linen)"/><rect x="7" y="2" width="91" height="9" rx="4" fill="#e4dbcd"/></g>
+ <g id="car"><rect x="-79" y="-29" width="162" height="67" rx="28" fill="#183033" opacity=".26"/><rect x="-80" y="-33" width="160" height="65" rx="25" fill="url(#roof)" stroke="#688180"/>
+  <rect x="-56" y="-28" width="108" height="55" rx="19" fill="#253b40"/><rect x="-28" y="-23" width="62" height="45" rx="9" fill="url(#roof)"/><path d="M-49-25l21 8M-49 25l21-8M47-24l-13 7M47 24l-13-7" stroke="#acbeba" stroke-width="3"/><path d="M-76-17v9m0 16v9" stroke="#f8f2d9" stroke-width="4"/><path d="M76-17v9m0 16v9" stroke="#b17461" stroke-width="4"/>
+ </g>
+ <g id="table"><use xlink:href="#chair" transform="translate(-23 -33)"/><use xlink:href="#chair" transform="translate(23 -33)"/><use xlink:href="#chair" transform="translate(-23 33) rotate(180)"/><use xlink:href="#chair" transform="translate(23 33) rotate(180)"/><rect x="-45" y="-17" width="94" height="44" rx="10" fill="#603821" opacity=".16"/><rect x="-46" y="-23" width="92" height="44" rx="10" fill="url(#oak)" stroke="#b79d76"/><use xlink:href="#tree" transform="scale(.21)"/></g>
+ <g id="sun"><rect x="-24" y="-58" width="48" height="116" rx="12" fill="#a48661"/><rect x="-21" y="-55" width="42" height="88" rx="9" fill="url(#linen)"/><rect x="-19" y="-51" width="38" height="24" rx="6" fill="#fffaf0"/></g>
+</defs>
+<rect width="1280" height="746" fill="url(#lawn)"/><rect width="1280" height="746" fill="url(#grass)"/>
+<path d="M0 0h466v112H0zM0 634h466v112H0zM0 325h204v92H0z" fill="url(#pave)"/>
+<path d="M200 6h264v100H200zM200 640h264v100H200z" fill="#6c857b" opacity=".25"/>
+<use xlink:href="#car" transform="translate(337 58)"/><use xlink:href="#car" transform="translate(337 691)"/>
+<path d="M629 157h255v469H629z" fill="url(#shade)"/>
+<rect x="624" y="147" width="252" height="460" rx="5" fill="url(#deck)" stroke="#9e8d76" stroke-width="3"/>
+<rect x="203" y="112" width="433" height="535" fill="url(#shade)"/>
+<rect x="204" y="112" width="420" height="522" fill="url(#wood)"/>
+<path d="M344 112h140v174H344zM344 460h280v174H344z" fill="url(#tile)"/>
+<path d="M344 286h140v174H344z" fill="#91ab9a" opacity=".32"/>
+<g><rect x="223" y="189" width="103" height="37" rx="6" fill="url(#oak)"/><rect x="246" y="191" width="58" height="8" rx="2" fill="#465554"/><rect x="257" y="207" width="36" height="13" rx="2" fill="#f9faf7"/><rect x="258" y="229" width="34" height="34" rx="9" fill="#92a29e"/><use xlink:href="#tree" transform="translate(316 199) scale(.26)"/></g>
+<rect x="361" y="174" width="49" height="98" rx="12" fill="#c6d8d8"/><rect x="366" y="180" width="39" height="86" rx="13" fill="#fbfcf9"/>
+<rect x="421" y="185" width="52" height="37" rx="5" fill="url(#oak)"/><ellipse cx="447" cy="204" rx="16" ry="12" fill="#f9faf3"/>
+<rect x="500" y="173" width="109" height="91" rx="12" fill="#c6c5b7" opacity=".59"/><use xlink:href="#sofa" x="501" y="175"/><ellipse cx="553" cy="236" rx="25" ry="17" fill="#c2aa8b"/>
+<path d="M217 438h93v10h-93zM220 346h74v14h-74z" fill="#b9a98e"/><use xlink:href="#tree" transform="translate(228 425) scale(.41)"/>
+<path d="M364 342h77v81h-77z" fill="#eee7da"/><path d="M364 350h77m-77 9h77m-77 9h77m-77 9h77m-77 9h77m-77 9h77m-77 9h77m-77 9h77" stroke="#998875" stroke-width="2" opacity=".65"/>
+<use xlink:href="#table" transform="translate(554 391) rotate(90)"/>
+<use xlink:href="#bed" transform="translate(221 528)"/><use xlink:href="#tree" transform="translate(230 602) scale(.34)"/>
+<rect x="366" y="532" width="44" height="34" rx="6" fill="url(#oak)"/><ellipse cx="388" cy="549" rx="14" ry="11" fill="#f9faf3"/><rect x="431" y="560" width="34" height="54" rx="14" fill="#f9faf4"/>
+<path d="M493 515h29v75h92v33H493z" fill="url(#oak)"/><rect x="499" y="532" width="17" height="32" rx="3" fill="#b9ceca"/><rect x="558" y="596" width="37" height="21" rx="3" fill="#58645d"/>
+<use xlink:href="#sofa" transform="translate(671 224) scale(1.48)"/><rect x="715" y="306" width="73" height="39" rx="7" fill="#f6e8d4"/>
+<use xlink:href="#table" transform="translate(748 478) scale(1.55) rotate(90)"/>
+<rect x="483" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="520" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="557" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="594" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="631" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="668" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="705" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="742" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="779" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="816" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="853" y="59" width="25" height="29" fill="#e3e3d8" rx="4"/>
+<rect x="882" y="493" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="911" y="495" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="940" y="501" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="969" y="511" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="998" y="525" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="1027" y="543" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="1056" y="565" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<rect x="1085" y="591" width="21" height="24" fill="#e3e3d8" rx="4"/>
+<circle cx="1133" cy="335" r="118" fill="url(#deck)" stroke="#faefe0" stroke-width="4"/><circle cx="1133" cy="335" r="38" fill="#e7ceaa"/><circle cx="1133" cy="335" r="33" fill="#52625c"/><path d="M1117 321l28 28m-28 0 28-28m-36 14h48" stroke="#dc8950" stroke-width="5"/>
+<use xlink:href="#chair" transform="translate(1133 256) rotate(0) scale(1.68)"/>
+<use xlink:href="#chair" transform="translate(1201 296) rotate(60) scale(1.68)"/>
+<use xlink:href="#chair" transform="translate(1201 375) rotate(120) scale(1.68)"/>
+<use xlink:href="#chair" transform="translate(1133 414) rotate(180) scale(1.68)"/>
+<use xlink:href="#chair" transform="translate(1065 375) rotate(240) scale(1.68)"/>
+<use xlink:href="#chair" transform="translate(1065 296) rotate(300) scale(1.68)"/>
+</svg>

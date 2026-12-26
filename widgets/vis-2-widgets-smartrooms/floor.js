@@ -1,6 +1,7 @@
 import {h, React} from './shared.js';
-import {clamp, edges, toPixels, wallParts} from './geometry.js';
-import {contact, numberOf, read} from './model.js';
+import {extent} from './openings.js';
+import {edges, toPixels, wallParts} from './geometry.js';
+import {contact, read} from './model.js';
 
 // Track rooms in the same rendered VIS view. Recalculate only on geometry
 // changes, including when a neighbouring room is resized, moved or removed.
@@ -68,13 +69,12 @@ function opening(edge, name, data, values) {
     const key = name[0].toUpperCase() + name.slice(1);
     const status = contact(read(values, data['oid' + key]));
     const open = status === 'offen' || status === 'gekippt';
-    const span = Math.min(edge.length * 0.78, isDoor ? 33 : 44);
-    const half = span / (2 * edge.length);
-    const at = clamp((numberOf(data[name + 'Pos']) ?? 50) / 100, half, 1 - half);
-    const a = edge.at(at - half, 2.7), b = edge.at(at + half, 2.7);
+    const {span, half, center:at, start, end} = extent(edge, name, data);
+    const flip = isDoor && data.doorFlip;
+    const a = edge.at(flip ? end : start, 2.7), b = edge.at(flip ? start : end, 2.7);
     const color = open ? '#cc690c' : isDoor ? '#63635b' : '#3c8289';
-    const leaf = edge.at(at - half, span + 2.7);
-    const turn = edge.u[0] * edge.normal[1] > edge.u[1] * edge.normal[0] ? 1 : 0;
+    const leaf = edge.at(flip ? end : start, span + 2.7);
+    const turn = (edge.u[0] * edge.normal[1] > edge.u[1] * edge.normal[0]) !== !!flip ? 1 : 0;
     return h('g', {key:name},
         line(a, b, isDoor ? '#e6e1d6' : '#d7f0f3', 6),
         isDoor && path('M' + b + ' A' + span + ',' + span + ' 0 0 ' + turn + ' ' + leaf, '#75756a', 1, '2 2'),

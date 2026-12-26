@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "vis-2-widgets-smartrooms",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "news": {
+      "0.2.0": {
+        "de": "Grafischer Fenster- und Türeditor, Außenobjekte, Leuchten und Markisen.",
+        "en": "Drag openings onto walls and place outdoor objects, lighting and awnings."
+      },
       "0.1.0": {
         "en": "First preview with SVG rooms, polygon editor, header, wind rose and camera.",
         "de": "Erste Testversion mit SVG-Räumen, Formeditor, Kopfzeile, Windrose und Kamera."
@@ -38,7 +42,7 @@
         "url": "vis-2-widgets-smartrooms/customWidgets.js",
         "bundlerType": "module",
         "i18n": "component",
-        "components": ["SmartRoom", "SmartHeader", "SmartWind", "SmartCamera"]
+        "components": ["SmartRoom", "SmartHeader", "SmartWind", "SmartCamera", "SmartOutdoor"]
       }
     }
   },
